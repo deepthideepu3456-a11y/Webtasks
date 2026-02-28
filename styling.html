@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Navbar Variations</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background-color:black;
+  padding: 30px;
+}
+
+/* Common Navbar Styling */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+  border:100px;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.brand {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.nav-left a {
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.nav-right input {
+  padding: 6px;
+  border-radius: 4px;
+  border: 1px solid white;
+}
+
+.nav-right button {
+  padding: 6px 10px;
+  margin-left: 5px;
+  border-radius: 4px;
+  border: 1px solid white;
+  cursor: pointer;
+}
+
+/* 1️ Dark Gray Navbar */
+.navbar-dark {
+  background-color: gray;
+}
+
+.navbar-dark .brand {
+  color: white;
+}
+
+.navbar-dark a {
+  color:lightblue;
+}
+
+.navbar-dark a:hover {
+  color: white;
+}
+
+.navbar-dark button {
+  background-color: lightblue;
+  border: none;
+}
+
+/* 2️ c                                                                                                  Gradient Blue Navbar */
+.navbar-gradient {
+  background: linear-gradient(to right, blue, lightblue);
+}
+
+.navbar-gradient .brand,
+.navbar-gradient a {
+  color: white;
+}
+
+.navbar-gradient input {
+  border: none;
+}
+
+.navbar-gradient button {
+  background-color: white;
+  border: none;
+}
+
+/* Light Blue Navbar */
+.navbar-lightblue {
+  background-color: #e3f2fd;
+}
+
+.navbar-lightblue .brand,
+.navbar-lightblue a {
+  color: darkblue;
+}
+
+.navbar-lightblue button {
+  background-color: #bbdefb;
+  border: none;
+}
+</style>
+</head>
+<body>
+
+<!-- 1 Dark Navbar -->
+<nav class="navbar navbar-dark">
+  <div class="nav-left">
+    <span class="brand">Brand</span>
+    <a href="">Home</a>
+    <a href="">About</a>
+    <a href="">Products</a>
+  </div>
+  <div class="nav-right">
+    <input type="text" placeholder="Search">
+    <button>Search</button>
+  </div>
+</nav>
+
+<!-- 2 Gradient Navbar -->
+<nav class="navbar navbar-gradient">
+  <div class="nav-left">
+    <span class="brand">Brand</span>
+    <a href="">Home</a>
+    <a href="">About</a>
+    <a href="">Products</a>
+  </div>
+  <div class="nav-right">
+    <input type="text" placeholder="Search">
+    <button>Search</button>
+  </div>
+</nav>
+
+<!-- 3️ Light Blue Navbar -->
+<nav class="navbar navbar-lightblue">
+  <div class="nav-left">
+    <span class="brand">Brand</span>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Products</a>
+  </div>
+  <div class="nav-right">
+    <input type="text" placeholder="Search">
+    <button>Search</button>
+  </div>
+</nav>
+
+</body>
+</html>
